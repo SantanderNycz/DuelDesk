@@ -1,0 +1,98 @@
+import Leaderboard from '../Leaderboard';
+import type { Profile } from '@shared/schema';
+
+export default function LeaderboardExample() {
+  const mockProfiles: Profile[] = [
+    {
+      id: '1',
+      name: 'The Ergonomic Enforcer',
+      age: 35,
+      bio: '',
+      avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=ErgoEnforcer',
+      type: 'character',
+      balance: 88,
+      agility: 70,
+      simulatedStrength: 90,
+      reach: 82,
+      strategy: 95,
+      fictionalIntimidation: 87,
+      deskExperience: 94,
+      wins: 56,
+      losses: 12,
+    },
+    {
+      id: '2',
+      name: 'Captain Deskbeard',
+      age: 32,
+      bio: '',
+      avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=CaptainDeskbeard',
+      type: 'character',
+      balance: 95,
+      agility: 78,
+      simulatedStrength: 82,
+      reach: 70,
+      strategy: 88,
+      fictionalIntimidation: 91,
+      deskExperience: 85,
+      wins: 42,
+      losses: 8,
+    },
+    {
+      id: '3',
+      name: 'Sarah Standing',
+      age: 28,
+      bio: '',
+      avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=SarahStanding',
+      type: 'human',
+      balance: 92,
+      agility: 85,
+      simulatedStrength: 68,
+      reach: 75,
+      strategy: 80,
+      fictionalIntimidation: 55,
+      deskExperience: 72,
+      wins: 28,
+      losses: 10,
+    },
+    {
+      id: '4',
+      name: 'Desk Ninja',
+      age: 24,
+      bio: '',
+      avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=DeskNinja',
+      type: 'character',
+      balance: 90,
+      agility: 95,
+      simulatedStrength: 70,
+      reach: 85,
+      strategy: 88,
+      fictionalIntimidation: 80,
+      deskExperience: 78,
+      wins: 25,
+      losses: 7,
+    },
+    {
+      id: '5',
+      name: 'You',
+      age: 30,
+      bio: '',
+      avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=You',
+      type: 'human',
+      balance: 75,
+      agility: 80,
+      simulatedStrength: 70,
+      reach: 65,
+      strategy: 85,
+      fictionalIntimidation: 60,
+      deskExperience: 75,
+      wins: 15,
+      losses: 5,
+    },
+  ];
+
+  return (
+    <div className="min-h-screen bg-background">
+      <Leaderboard profiles={mockProfiles} currentUserId="5" />
+    </div>
+  );
+}
